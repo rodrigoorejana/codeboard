@@ -1,9 +1,11 @@
 import './App.css';
-import Links from '../src/features/links';
+import Mylinks from '../src/features/Mylinks';
+import Tasks from './features/Tasks';
 function App() {
   return (
     <div className="App">
-      <Links />
+      <Mylinks />
+      <Tasks />
     </div>
   );
 }

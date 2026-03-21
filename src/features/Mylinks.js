@@ -22,7 +22,7 @@ const socialMediaIcon = [
   },
 ];
 
-const Links = () => {
+const Mylinks = () => {
   return (
     <Container maxWidth="sm">
       <Grid container spacing={2}>
@@ -40,10 +40,10 @@ const Links = () => {
             />
           </Grid>
         ))}
-
+          
       </Grid>
     </Container>
   );
 };
 
-export default Links;
+export default Mylinks;
